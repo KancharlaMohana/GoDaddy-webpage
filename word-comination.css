@@ -1,0 +1,26 @@
+.word-combinations {
+    display: flex;
+    margin: 2% 8% 4% 4%;
+    gap: 43px;
+}
+
+.word-combinations-image {
+    width: 100%;
+}
+
+.word-combinations-image img {
+    width: 575px;
+    height: 68vh;
+}
+
+.word-combinations-text {
+    padding-top: 5%;
+}
+
+.word-combinations-text h1 {
+    font-size: 1.3rem;
+}
+
+.word-combinations-text p {
+    font-size: 1rem;
+}

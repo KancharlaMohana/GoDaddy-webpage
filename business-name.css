@@ -1,0 +1,41 @@
+.business-name-container {
+    display: flex;
+    margin: 4% 4% 4% 8%;
+    gap: 48px;
+}
+
+.business-name-text {
+    padding: 4% 2.1% 0% 0%;
+}
+
+.business-name-text h1 {
+    font-size: 1.2rem;
+}
+
+.business-name-text p {
+    font-size: 15px;
+}
+
+.business-name-text span {
+    text-decoration: underline;
+}
+
+.business-name-text span:hover {
+    text-decoration: none;
+    color: rgb(10, 136, 123);
+}
+
+.business-name-image img {
+    width: 575px;
+    height: 70vh;
+}
+
+.business-name-image {
+    width: 90%;
+}
+.business-name-text-up p {
+    padding: 0% 2% 0% 0%;
+}
+.business-name-text-down p {
+    padding: 0% 2% 0% 0%;
+}

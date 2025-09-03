@@ -1,0 +1,13 @@
+.register-container {
+    text-align: center;
+    margin: 7% 23% 3% 23%;
+}
+
+.register-container h1 {
+    font-size: 2.6rem;
+}
+
+.register-container p {
+    font-size: 16px;
+    width: 95%;
+}

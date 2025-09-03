@@ -1,0 +1,51 @@
+.scroll-container {
+    display: flex;
+    overflow: hidden;
+    background: #a8fff9;
+    white-space: nowrap;
+    padding: 3% 0%;
+    font-size: 18px;
+}
+
+.scroll-content span2,
+span4 {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.scroll-content {
+    display: flex;
+    gap: 2rem;
+    flex-shrink: 0;
+    animation: marquee 30s linear infinite;
+}
+
+.scroll-content span1::after {
+    content: " • ";
+}
+
+.scroll-content span2::after {
+    content: " • ";
+}
+
+.scroll-content span3::after {
+    content: " • ";
+}
+
+.scroll-content span4::after {
+    content: " • ";
+}
+
+.scroll-content span5::after {
+    content: " • ";
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
